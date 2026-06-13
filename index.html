@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Module design — an overview and how-to guide for designing or reviewing a module. CC BY-NC-SA.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Module design – An overview and how to guide</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- =====================================================================
+       Sticky Navigation Bar
+       ===================================================================== -->
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a class="nav-home" href="index.html" aria-label="Module design — home">Module design</a>
+    <a class="nav-about" href="posts/cc-by-nc-sa.html">About</a>
+    <button
+      id="burger"
+      class="burger"
+      aria-label="Open chapter menu"
+      aria-expanded="false"
+      aria-controls="drawer-overlay"
+    >
+      <span class="burger__bar" aria-hidden="true"></span>
+      <span class="burger__bar" aria-hidden="true"></span>
+      <span class="burger__bar" aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <!-- =====================================================================
+       Drawer Overlay
+       ===================================================================== -->
+  <div id="drawer-overlay" class="drawer-overlay" role="dialog" aria-modal="true" aria-label="Chapter navigation">
+    <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="drawer-panel" class="drawer-panel">
+      <button id="drawer-close" class="drawer-close" aria-label="Close chapter menu">✕ Close</button>
+      <p class="drawer-label" aria-hidden="true">Chapters</p>
+      <ul class="drawer-nav" role="list">
+        <li><a href="posts/introduction.html"><span class="drawer-nav__num" aria-hidden="true">1</span>Why is module design important?</a></li>
+        <li><a href="posts/chapter-1.html"><span class="drawer-nav__num" aria-hidden="true">2</span>What is a module made of?</a></li>
+        <li><a href="posts/chapter-2.html"><span class="drawer-nav__num" aria-hidden="true">3</span>Level descriptors, aims &amp; objectives</a></li>
+        <li><a href="posts/chapter-3.html"><span class="drawer-nav__num" aria-hidden="true">4</span>Subject Benchmark Statements</a></li>
+        <li><a href="posts/chapter-4.html"><span class="drawer-nav__num" aria-hidden="true">5</span>Module (learning) Aims</a></li>
+        <li><a href="posts/chapter-5.html"><span class="drawer-nav__num" aria-hidden="true">6</span>Constructive alignment</a></li>
+        <li><a href="posts/cc-by-nc-sa.html"><span class="drawer-nav__num" aria-hidden="true">—</span>CC BY-NC-SA</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       Hero
+       ===================================================================== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="hero__eyebrow" aria-hidden="true">An overview and how-to guide</p>
+    <h1 class="hero__title" id="hero-title">
+      <span class="highlight">Module</span> design
+    </h1>
+    <p class="hero__subtitle">
+      Practical support and guidance for staff designing or reviewing a module —
+      from aims and outcomes through to constructive alignment.
+    </p>
+  </section>
+
+  <!-- =====================================================================
+       Chapter Card Grid
+       ===================================================================== -->
+  <main id="content" tabindex="-1">
+    <section class="chapters" aria-labelledby="chapters-heading">
+      <h2 class="chapters__heading" id="chapters-heading">Browse the guide</h2>
+
+      <div class="chapter-grid">
+
+        <!-- 1: Why is module design important? -->
+        <a class="chapter-card chapter-card--1" href="posts/introduction.html"
+           aria-label="Chapter 1: Why is module design important?">
+          <img
+            class="chapter-card__img"
+            src="https://johnmac.me/module-design/files/2018/06/once-upon-a-time-719174_1280.jpg"
+            alt="Open book on a wooden table"
+            loading="lazy"
+          >
+          <span class="chapter-card__num" aria-hidden="true">1</span>
+          <div class="chapter-card__body">
+            <p class="chapter-card__tag">Introduction</p>
+            <h3 class="chapter-card__title">Why is module design important?</h3>
+            <p class="chapter-card__excerpt">
+              Effective module design sits at the heart of meaningful learning. Discover
+              how taking time to consider aims, activities and assessment creates an
+              engaging student experience.
+            </p>
+            <span class="chapter-card__cue" aria-hidden="true">Read <span>→</span></span>
+          </div>
+        </a>
+
+        <!-- 2: What is a module made of? -->
+        <a class="chapter-card chapter-card--2" href="posts/chapter-1.html"
+           aria-label="Chapter 2: What is a module made of?">
+          <img
+            class="chapter-card__img"
+            src="https://johnmac.me/module-design/files/2018/06/blackboard-business-chalkboard-355988.jpg"
+            alt="Chalkboard with diagrams"
+            loading="lazy"
+          >
+          <span class="chapter-card__num" aria-hidden="true">2</span>
+          <div class="chapter-card__body">
+            <p class="chapter-card__tag">The Module Map</p>
+            <h3 class="chapter-card__title">What is a module made of?</h3>
+            <p class="chapter-card__excerpt">
+              Explore the core elements every successful module should incorporate,
+              using the Module Map as a visual overview of key stages and relationships.
+            </p>
+            <span class="chapter-card__cue" aria-hidden="true">Read <span>→</span></span>
+          </div>
+        </a>
+
+        <!-- 3: Level descriptors -->
+        <a class="chapter-card chapter-card--3" href="posts/chapter-2.html"
+           aria-label="Chapter 3: Exploring the Module Map — level descriptors, aims and objectives">
+          <img
+            class="chapter-card__img"
+            src="https://johnmac.me/module-design/files/2018/05/2_philosophy.jpg"
+            alt="Abstract philosophical background"
+            loading="lazy"
+          >
+          <span class="chapter-card__num" aria-hidden="true">3</span>
+          <div class="chapter-card__body">
+            <p class="chapter-card__tag">SCQF &amp; Level Descriptors</p>
+            <h3 class="chapter-card__title">Level descriptors, aims &amp; objectives</h3>
+            <p class="chapter-card__excerpt">
+              Understand how all Scottish degree programmes align to the SCQF and
+              what the 12 levels mean for module design and student expectations.
+            </p>
+            <span class="chapter-card__cue" aria-hidden="true">Read <span>→</span></span>
+          </div>
+        </a>
+
+        <!-- 4: Subject Benchmark Statements -->
+        <a class="chapter-card chapter-card--4" href="posts/chapter-3.html"
+           aria-label="Chapter 4: Subject Benchmark Statements">
+          <img
+            class="chapter-card__img"
+            src="https://johnmac.me/module-design/files/2018/06/library-869061_1920.jpg"
+            alt="Library shelves with books"
+            loading="lazy"
+          >
+          <span class="chapter-card__num" aria-hidden="true">4</span>
+          <div class="chapter-card__body">
+            <p class="chapter-card__tag">QAA Standards</p>
+            <h3 class="chapter-card__title">Subject Benchmark Statements</h3>
+            <p class="chapter-card__excerpt">
+              Learn how QAA Subject Benchmark Statements define graduate abilities
+              and how they should inform the design of your module and programme.
+            </p>
+            <span class="chapter-card__cue" aria-hidden="true">Read <span>→</span></span>
+          </div>
+        </a>
+
+        <!-- 5: Module Aims -->
+        <a class="chapter-card chapter-card--5" href="posts/chapter-4.html"
+           aria-label="Chapter 5: Module (learning) Aims">
+          <img
+            class="chapter-card__img"
+            src="https://johnmac.me/module-design/files/2018/06/4_production.jpg"
+            alt="Hands writing notes at a desk"
+            loading="lazy"
+          >
+          <span class="chapter-card__num" aria-hidden="true">5</span>
+          <div class="chapter-card__body">
+            <p class="chapter-card__tag">Aims &amp; Outcomes</p>
+            <h3 class="chapter-card__title">Module (learning) Aims</h3>
+            <p class="chapter-card__excerpt">
+              Distinguish between module aims and learning outcomes, and learn how to
+              write outcomes that are demonstrable, measurable and appropriately levelled.
+            </p>
+            <span class="chapter-card__cue" aria-hidden="true">Read <span>→</span></span>
+          </div>
+        </a>
+
+        <!-- 6: Constructive alignment -->
+        <a class="chapter-card chapter-card--6" href="posts/chapter-5.html"
+           aria-label="Chapter 6: Designing constructively aligned learning and teaching activities">
+          <img
+            class="chapter-card__img"
+            src="https://johnmac.me/module-design/files/2018/06/concept-1868728_1280.jpg"
+            alt="Light bulb concept illustration"
+            loading="lazy"
+          >
+          <span class="chapter-card__num" aria-hidden="true">6</span>
+          <div class="chapter-card__body">
+            <p class="chapter-card__tag">Constructive Alignment</p>
+            <h3 class="chapter-card__title">Designing aligned learning &amp; teaching activities</h3>
+            <p class="chapter-card__excerpt">
+              Discover how to align your module's aims, outcomes, learning activities and
+              assessments for a consistent and successful student experience.
+            </p>
+            <span class="chapter-card__cue" aria-hidden="true">Read <span>→</span></span>
+          </div>
+        </a>
+
+        <!-- 7: CC BY-NC-SA -->
+        <a class="chapter-card chapter-card--7" href="posts/cc-by-nc-sa.html"
+           aria-label="CC BY-NC-SA — licensing and attribution">
+          <img
+            class="chapter-card__img"
+            src="https://johnmac.me/module-design/files/2019/06/wood-3350571_1280-980x684.jpg"
+            alt="Wooden boards background"
+            loading="lazy"
+          >
+          <span class="chapter-card__num" aria-hidden="true">—</span>
+          <div class="chapter-card__body">
+            <p class="chapter-card__tag">Licence</p>
+            <h3 class="chapter-card__title">CC BY-NC-SA</h3>
+            <p class="chapter-card__excerpt">
+              This resource is remixed from 'Module design @ GCU' under a Creative
+              Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence.
+            </p>
+            <span class="chapter-card__cue" aria-hidden="true">Read <span>→</span></span>
+          </div>
+        </a>
+
+      </div><!-- /chapter-grid -->
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Footer
+       ===================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license" class="cc-badge"
+       aria-label="Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International">
+      <img src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png"
+           alt="Creative Commons Licence" width="88" height="31" loading="lazy">
+    </a>
+    <p>
+      Based on <a href="https://spark.adobe.com/page/qthfWpT7ZSwRF/">'Module design @ GCU'</a>
+      by the Academic Development Team at Glasgow Caledonian University.
+      Remixed under <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a>.
+    </p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
